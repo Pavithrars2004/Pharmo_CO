@@ -1,0 +1,10 @@
+[
+  {
+    "genericName": "Paracetamol",
+    "brandNames": ["Crocin", "Calpol"],
+    "drugClass": "Analgesic",
+    "uses": "Fever and pain relief",
+    "sideEffects": ["Nausea", "Liver damage (overdose)"],
+    "route": "Oral"
+  }
+]
